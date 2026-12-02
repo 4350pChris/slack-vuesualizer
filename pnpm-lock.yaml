@@ -39,8 +39,8 @@ importers:
         specifier: 14.4.0
         version: 14.4.0(magic-string@1.4.5)(magicast@0.5.5)(nuxt@4.7.0(7914cd8f07123a607b417486e7a91ccb))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@24.2.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.49.2)(yaml@2.9.0)))(vue@3.5.46(typescript@5.9.3))
       '@zip.js/zip.js':
-        specifier: 2.25.0
-        version: 2.25.0
+        specifier: 2.25.1
+        version: 2.25.1
       async-sema:
         specifier: 3.1.1
         version: 3.1.1
@@ -2675,8 +2675,8 @@ packages:
     resolution: {integrity: sha512-ueFCcIPaMgtuYDS9u0qlUoEvj6GiSsKrwnOLPp9SshqjtcRaR1IEHRjoReq3sXNydsF5i0ZnmuYgXq9dV53t0g==}
     engines: {node: '>=18.0.0'}
 
-  '@zip.js/zip.js@2.25.0':
-    resolution: {integrity: sha512-oNRqUuU1XFu6G5d7Z0jufJ9dS9WteO0xiU/PNxsUrb4itZCsSbn191jpJzU00Gmc6S680X3DPZeF5EV4zAEMAg==}
+  '@zip.js/zip.js@2.25.1':
+    resolution: {integrity: sha512-/ZRBU5LNmnmj/4SGnvSmYe5UMavqeOg4MvfoMhAr0CRQGpRITwOJ8QD+9ppCIEkuzXJVDz0pIc8ZHCXoKCio1Q==}
     engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
   abbrev@3.0.1:
@@ -8955,7 +8955,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@zip.js/zip.js@2.25.0': {}
+  '@zip.js/zip.js@2.25.1': {}
 
   abbrev@3.0.1: {}
 
