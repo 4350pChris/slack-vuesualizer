@@ -83,7 +83,7 @@
     "vue-tsc": "^3.3.11"
   },
   "volta": {
-    "node": "24.24.0"
+    "node": "26.15.0"
   },
   "packageManager": "pnpm@11.29.0"
 }
