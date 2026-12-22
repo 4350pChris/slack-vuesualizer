@@ -51,8 +51,8 @@ importers:
         specifier: 3.9.0
         version: 3.9.0
       filesize:
-        specifier: 11.0.37
-        version: 11.0.37
+        specifier: 11.0.38
+        version: 11.0.38
       gsap:
         specifier: ^3.12.5
         version: 3.15.1
@@ -3534,8 +3534,8 @@ packages:
   file-uri-to-path@1.0.0:
     resolution: {integrity: sha512-0Zt+s3L7Vf1biwWZ29aARiVYLx7iMGnEUl9x33fbB/j3jR81u/O2LbqK+Bm1CDSNDKVtJ/YjwY7TUd5SkeLQLw==}
 
-  filesize@11.0.37:
-    resolution: {integrity: sha512-LlPL6iV6cl6E238oBqem5CDB93K/aG+uGEbDnlxzWQxkyonJeZ2Dc+cwQh8WK0Pu4uok2PjWaPlMinh/CQjmUA==}
+  filesize@11.0.38:
+    resolution: {integrity: sha512-2nYDIwV6AwLIJjUsbD3jK5hshJhHiHoHPkKurI2kxS/vpMY3SJ6277v4OV7bX+0HGKj09xHe19potAoUJPhXtA==}
     engines: {node: '>= 10.8.0'}
 
   fill-range@7.1.1:
@@ -9753,7 +9753,7 @@ snapshots:
 
   file-uri-to-path@1.0.0: {}
 
-  filesize@11.0.37: {}
+  filesize@11.0.38: {}
 
   fill-range@7.1.1:
     dependencies:
